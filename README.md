@@ -1,5 +1,5 @@
-# Tribu CRM
+# Tribu Suite
 
-Descargas de Tribu CRM para Android, Windows, Mac y Linux.
+Descargas de Tribu Suite para Mac y Linux. Windows y Android van por Microsoft Store y Play Store.
 
 Descarga la última versión desde la sección **Releases** de este repositorio.
